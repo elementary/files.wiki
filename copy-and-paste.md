@@ -52,10 +52,10 @@ Copy a file and paste into a read-only folder.
 
 ## Trash related test cases 
 
-### [TRASH-12](trash.md#trash-12)
+### [TRASH-12](https://github.com/elementary/files/wiki/trash#trash-12)
 
-### [TRASH-13](trash.md#trash-13)
+### [TRASH-13](https://github.com/elementary/files/wiki/trash#trash-13)
 
-### [TRASH-14](trash.md#trash-14)
+### [TRASH-14](https://github.com/elementary/files/wiki/trash#trash-14)
 
-### [TRASH-15](trash.md#trash-15)
+### [TRASH-15](https://github.com/elementary/files/wiki/trash#trash-15)
