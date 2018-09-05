@@ -11,12 +11,12 @@ Copy a single local file and paste into another local folder that is open in ano
 ### COPY-02
 Copy a single local folder and paste into another local folder that is open in another window.
 
-**Expected** The folder and all files and folders contained therein are copied into the destination folder. When the folder has been created, a corresponding file icon appears in the view of the destination folder and is selected.  If the contents of the folder are large, a progress dialog appears with an option to cancel.  Cancelling the transfer leaves any folders and files that have already been created in place.   The operation can be undone with Ctrl-Z and redone with Ctrl-Shift-Z if it was not cancelled.
+**Expected** The folder and all files and folders contained therein are copied into the destination folder. When the folder has been created, a corresponding file icon appears in the view of the destination folder and is selected.  If the contents of the folder are large, a progress dialog appears with an option to cancel.  Canceling the transfer leaves any folders and files that have already been created in place.   The operation can be undone with Ctrl-Z and redone with Ctrl-Shift-Z if it was not canceled.
 
 ### COPY-03
 Repeat tests 01 and 02 using a multiple selection of files and folders.
 
-**Expected** The selection is copied to the destination and all items are selected.   The operation can be undone with Ctrl-Z and redone with Ctrl-Shift-Z.
+**Expected** The selection is copied to the destination and all items are selected.   The operation can be undone with Ctrl-Z and redone with Ctrl-Shift-Z. The operation does not slow down exponentially after copying with a large selection.
 
 ### COPY-04
 Repeat tests 01, 02 and 03 using a destination on a remote samba server.
