@@ -28,6 +28,11 @@ Repeat DND-01 and DND-01a but *while dragging* press the `<Alt>` key.
 
 **Expected**  The drag emblem should change from "Move" to "Ask" if there was at least one valid action.
 
+### DND-01E
+Repeat DND-01 and DND-01a but with a destination on a separate file system (so default action is "Copy"). While dragging* press the `<Shift>` key.
+
+**Expected**  The drag emblem should change from "Copy" to "Move".
+
 ### DND-02
 Using the secondary button and no modifier, drag single local file and drop into another writable local folder in the same file system that is open in the same view.
 
