@@ -19,7 +19,7 @@ Repeat DND-01 and DND-01a but *while dragging* press the `<Ctrl>` key.
 **Expected**  The drag emblem should change from "Move" to "Copy" and the file should be copied when dropped.
 
 ### DND-01C
-Repeat DND-01 and DND-01a but *while dragging* press the `<Alt>` key.
+Repeat DND-01 and DND-01a but *while dragging* press the `<Shift><Ctrl>` keys.
 
 **Expected**  The drag emblem should change from "Move" to "Ask". On dropping, a context menu opens giving options to Move, Copy, Link or Cancel.
 
