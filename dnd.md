@@ -21,7 +21,7 @@ Repeat DND-01 and DND-01a but *while dragging* press the `<Ctrl>` key.
 ### DND-01C
 Repeat DND-01 and DND-01a but *while dragging* press the `<Shift><Ctrl>` keys.
 
-**Expected**  The drag emblem should change from "Move" to "Ask". On dropping, a context menu opens giving options to Move, Copy, Link or Cancel.
+**Expected**  The drag emblem should change from "Move" to "Link".
 
 ### DND-02
 Using the secondary button and no modifier, drag single local file and drop into another writable local folder in the same file system that is open in the same view.
