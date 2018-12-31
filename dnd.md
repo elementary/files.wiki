@@ -42,3 +42,20 @@ Using the secondary button and no modifier, drag single local file and drop into
 Repeat DND-02 with the destination folder open in another window.
 
 **Expected**  The same results as DND-02.  
+
+### DND-03
+Drag a file with the primary button and drop onto its parent folder.
+
+**Expected**  While hovering the parent folder, the 'link' emblem should show. When dropped a link is created.
+
+### DND-03A
+Drag a file with the secondary button and drop onto its parent folder.
+
+**Expected**  While hovering the parent folder, the 'ask' emblem should show. When dropped a context menu with options to "Link", "Copy" or "Cancel" is shown.  Choosing the "Copy" options copies the file to a new file with a modified name.
+
+
+### DND-03B
+Drag a file with the primary button and while dragging hold down `<Ctrl>`. Drop onto its parent folder.
+
+**Expected**  While hovering the parent folder, the 'copy' emblem should show. When dropped a copy with a modified name is created.
+ 
