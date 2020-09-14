@@ -1,0 +1,1 @@
+The answer to further questions may be found on [Stack Exchange](https://elementaryos.stackexchange.com/questions/tagged/pantheon-files)
