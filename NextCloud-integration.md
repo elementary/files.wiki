@@ -3,7 +3,7 @@
 Files now has simple NextCloud integration out of the box on Hera, however some other components are not shipped out of the box.
 You will need to install the NextCloud client library and app. A simple guide for setting up NextCloud integration in Files on elementary Hera can be found here:
 
-https://linux.marco.betschart.name/elementary-OS/Nextcloud-Client.html
+https://github.com/marbetschar/marco.betschart.name/blob/master/resources/linux-desktop/install-nextcloud-client.md
 
 ## Setting up a NextCloud server
 
