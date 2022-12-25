@@ -2,10 +2,9 @@
 
 ### SIDE-01
 
-Rename a bookmark using the `Rename` entry in the context menu or by hitting `F2`
+Rename a bookmark using the `Rename` entry in the context menu.
 
 **expected**: the name of the bookmark is editable and any click any where on the sidebar is ignored. 
-If the mouse is not over the sidebar,  `F2` doesn't make the bookmark editable
 
 ### SIDE-02
 
