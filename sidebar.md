@@ -15,9 +15,10 @@ Start renaming a bookmark and cancel the operation in the following ways:
 **expected**: the renaming operation is canceled 
 
 ### SIDE-03
-Rename a bookmark to an empty string
+Attempt to rename a bookmark to an empty string
 
-**expected**: the renaming operation is canceled and the old name is used instead
+**expected**: the renaming operation is disallowed. Remains in renaming mode until canceled or a valid name entered
+
 
 ### SIDE-04
 Remove the bookmark file `~/.config/gtk-3.0/bookmarks` while Files is closed.  Open Files.
