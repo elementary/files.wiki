@@ -11,8 +11,6 @@ Rename a bookmark using the `Rename` entry in the context menu.
 Start renaming a bookmark and cancel the operation in the following ways: 
    - moving the mouse outside of the sidebar
    - hitting the `Escape` key 
-   - hitting the `Arrow up` key
-   - hitting `Arrow down` key
    
 **expected**: the renaming operation is canceled 
 
