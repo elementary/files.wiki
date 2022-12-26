@@ -57,9 +57,12 @@ Repeat 07, 08 and 09 using a file item already having a bookmark.
 ### SIDE-10
 Drag a custom personal bookmark out of the Sidebar.
 
-**expected**: Gtk3: The bookmark is removed (with an animation). 
+**expected**: 
+* Gtk3: The bookmark is removed (with an animation)
+* Gtk4: The bookmark acts as a drag source for its uri, which may be  dropped between other bookmarks to reorder the sidebar (but not onto other bookmarks) or onto other suitable targets to receive a text uri. 
 
-              Gtk4: The bookmark acts as a drag source for its uri, which may be  dropped between other bookmarks to reorder the sidebar (but not onto other bookmarks) or onto other suitable targets to receive a text uri.
+
+              
 
 ### SIDE-10a
 Attempt to drag a system bookmark out of the Sidebar.
