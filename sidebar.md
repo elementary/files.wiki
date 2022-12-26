@@ -46,19 +46,20 @@ Drag a file (non-folder) item, for which there is no existing bookmark, from the
 **expected**: A line appears between the bookmarks to indicate where the drop will occur; a "copy" emblem appears on the drag icon.  On dropping, a new bookmark is created where indicated by the line, having a mime-type icon.
 
 ### SIDE-09
-Repeat o7 and 08 using the "Bookmark" option in the file item context menu.
+Repeat 07 and 08 using the "Bookmark" option in the file item context menu.
 
-**expected**: A new bookmark is created at the bottom of the custom bookmark list, just above the Trash bookmark.
+**expected**: A new bookmark is created in the custom bookmark list, position depends on version.
 
 ### SIDE-09a
-Repeat 07, o8 and 09 using a file item already having a bookmark.
+Repeat 07, 08 and 09 using a file item already having a bookmark.
 
-**expected**: No bookmark is created. No "Bookmark" option appears in the context menu.
-
+**expected**: No bookmark is created.
 ### SIDE-10
 Drag a custom personal bookmark out of the Sidebar.
 
-**expected**: An animation appears and the bookmark is removed.
+**expected**: Gtk3: The bookmark is removed (with an animation). 
+
+              Gtk4: The bookmark acts as a drag source for its uri, which may be  dropped between other bookmarks to reorder the sidebar (but not onto other bookmarks) or onto other suitable targets to receive a text uri.
 
 ### SIDE-10a
 Attempt to drag a system bookmark out of the Sidebar.
