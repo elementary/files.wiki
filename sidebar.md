@@ -83,6 +83,7 @@ Secondary click on a system bookmark
 **expected**:
 For "Home", "Recent" and "Trash"
 * Gtk3 & Gtk4: There is no "Remove" option.
+
 For other User Special Directories
 * There is an active "Remove" option
 
