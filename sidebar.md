@@ -9,8 +9,8 @@ Rename a bookmark using the `Rename` entry in the context menu.
 ### SIDE-02
 
 Start renaming a bookmark and cancel the operation in the following ways: 
-   - moving the mouse outside of the sidebar
-   - hitting the `Escape` key 
+* moving the mouse outside of the sidebar
+* hitting the `Escape` key 
    
 **expected**: the renaming operation is canceled 
 
@@ -18,7 +18,6 @@ Start renaming a bookmark and cancel the operation in the following ways:
 Attempt to rename a bookmark to an empty string
 
 **expected**: the renaming operation is disallowed. Remains in renaming mode until canceled or a valid name entered
-
 
 ### SIDE-04
 Remove the bookmark file `~/.config/gtk-3.0/bookmarks` (`~/.config/gtk4/bookmarks`) while Files is closed.  Open Files.
@@ -54,6 +53,7 @@ Repeat 07 and 08 using the "Bookmark" option in the file item context menu.
 Repeat 07, 08 and 09 using a file item already having a bookmark.
 
 **expected**: No bookmark is created.
+
 ### SIDE-10
 Drag a custom personal bookmark out of the Sidebar.
 
@@ -61,15 +61,13 @@ Drag a custom personal bookmark out of the Sidebar.
 * Gtk3: The bookmark is removed (with an animation)
 * Gtk4: The bookmark acts as a drag source for its uri, which may be  dropped between other bookmarks to reorder the sidebar (but not onto other bookmarks) or onto other suitable targets to receive a text uri. 
 
-
-              
-
 ### SIDE-10a
 Attempt to drag a system bookmark or User Special Directory out of the Sidebar.
 
 **expected**: 
 For "Home", "Recent" and "Trash"
 * Gtk3 & Gtk4: Nothing happens.
+
 For User Special Directories
 * Gtk3: The bookmark is removed
 * Gtk4: The bookmark acts as a drag source
