@@ -65,9 +65,14 @@ Drag a custom personal bookmark out of the Sidebar.
               
 
 ### SIDE-10a
-Attempt to drag a system bookmark out of the Sidebar.
+Attempt to drag a system bookmark or User Special Directory out of the Sidebar.
 
-**expected**: Nothing happens.
+**expected**: 
+For "Home", "Recent" and "Trash"
+* Gtk3 & Gtk4: Nothing happens.
+For User Special Directories
+* Gtk3: The bookmark is removed
+* Gtk4: The bookmark acts as a drag source
 
 ### SIDE-11
 Secondary click on a custom personal bookmark and select the "Remove" option.
@@ -77,7 +82,11 @@ Secondary click on a custom personal bookmark and select the "Remove" option.
 ### SIDE-11a
 Secondary click on a system bookmark
 
-**expected**:There is no "Remove" option.
+**expected**:
+For "Home", "Recent" and "Trash"
+* Gtk3 & Gtk4: There is no "Remove" option.
+For other User Special Directories
+* There is an active "Remove" option
 
 ### SIDE-12
 Send a folder that has a personal custom bookmark to trash.
