@@ -34,19 +34,19 @@ Select folders and files in any view
 **Expected:** An overlay is displayed at the bottom on the window with the selected folder count, the selected file count and the sum of the file sizes.
 
 ### SELECT-04
-In any view, primary button down on white space and  drag diagonally.
+In any view, primary button down on background or whitespace in __unselected__ filename and drag diagonally.
 
 **Expected:** A shaded rectangle appears and any icon touched by it is selected. Icons leaving the rectangle become deselected. Selection remains when button is released.
 
 ### SELECT-05
-In List View, primary button down on white space in Filename column and  drag.
+In any view, primary button down on whitespace in __selected__ filename and drag diagonally.
 
-**Expected:** A shaded rectangle appears and any icon touched by it is selected. Icons leaving the rectangle become deselected. Selection remains when button is released.
+**Expected:** A drag starts involving all selected items.
 
 ### SELECT-06
-In List View, primary button down on white space in Size, Type or Modified column and  drag.
+In List View, primary button down on Size, Type or Modified column and drag.
 
-**Expected:** No shaded rectangle appears. Only row initially clicked on is selected.
+**Expected:** Rubberband selection occurs whether not the item was already selected
 
 ### SELECT-07
 In any view, select some files.  Change to a different view.
