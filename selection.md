@@ -1,32 +1,40 @@
 ## Test cases for the item selection
 
 ### SELECT-01a
-Select files (and only files) in the icon view and Miller column view
+Select a single file in any view
 
-**Expected:** When the mouse is hovered over any of the selected files, an overlay is displayed at the bottom on the window with the selected file count and the sum of the file sizes
+**Expected:** An overlay is displayed at the bottom on the window with the full selected file name (limited by window width),type and size.
+
+Select multiple files (and only files) in any view
+
+**Expected:** An overlay is displayed at the bottom on the window with the selected file count and the sum of the file sizes. 
+
+Unselect all files in any view
+
+**Expected:** The selection property overlay disappears.  No overlay appears on hovering an unselected file.
 
 ### SELECT-01b
-Select files (and only files) in the icon view and Miller column view in the bottom end corner or the view and hover the mouse over the selection.
+Select files in any view.  Hover the pointer over the overlay.
 
-**Expected:** The overlay appears in the opposite corner, or moves to the opposite corner when the pointer enters it (continuing any ongoing count).
+**Expected:** The overlay moves to the opposite side.
 
 ### SELECT-02a
-Select two or more folders (and only folders ) in the icon view and Miller column view
+Select two or more folders (and only folders ) in any view
 
-**Expected:** When the mouse is hovered over any of the selected files, an overlay is displayed at the bottom on the window with the selected folder count
+**Expected:** An overlay is displayed at the bottom on the window with the selected folder count
 
 ### SELECT-02b
-Select one folder in the icon view and Miller column view
+Select one folder in any view
 
-**Expected:** When the mouse is hovered over the selected folder, an overlay is displayed at the bottom on the window with the subfolder count and file count within the folder and the total size. An 'in progress' animation appears until the data is ready.
+**Expected:** An overlay is displayed at the bottom on the window with the subfolder count and file count within the folder and the total size. An 'in progress' animation appears until the data is ready.
 
 ### SELECT-03
-Select folders and files in the icon view and Miller column view
+Select folders and files in any view
 
-**Expected:** When the mouse is hovered over any of the selected files, an overlay is displayed at the bottom on the window with the selected folder count, the selected file count and the sum of the file sizes.
+**Expected:** An overlay is displayed at the bottom on the window with the selected folder count, the selected file count and the sum of the file sizes.
 
 ### SELECT-04
-In Icon View and Column View, primary button down on white space and  drag diagonally.
+In any view, primary button down on white space and  drag diagonally.
 
 **Expected:** A shaded rectangle appears and any icon touched by it is selected. Icons leaving the rectangle become deselected. Selection remains when button is released.
 
