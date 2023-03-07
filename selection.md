@@ -97,3 +97,13 @@ In all views of a folder containing multiple files, in single-click mode, select
 In all views of a folder containing multiple files, select some files.  Press the up and down arrows while holding down the control key.
 
 **Expected:**  The cursor moves (prelit icon) but the selection does not change.
+
+### SELECT-15a
+In all views, cut-paste items from another window or tab onto empty space.
+
+**Expected:** The newly created items are pre-selected.
+
+### SELECT-15b
+In all views, drag-drop items from another window or tab onto empty space.
+
+**Expected:** The newly created items are pre-selected.
