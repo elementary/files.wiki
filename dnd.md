@@ -59,3 +59,9 @@ Drag a file with the primary button and while dragging hold down `<Ctrl>`. Drop 
 
 **Expected**  While hovering the parent folder, the 'copy' emblem should show. When dropped a copy with a modified name is created.
  
+
+### DND-04
+Repeat above tests using an expanded empty directory in ListView, dropping onto the dummy item.
+
+**Expected**  The results should be the same as for dropping onto the dummy's parent *except* that the folder does not auto-open.
+ 
